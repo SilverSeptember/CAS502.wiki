@@ -1,7 +1,7 @@
 ## How to Use the Application
 
 ### Installation/Set up
-[See the Installation Guide](https://github.com/SilverSeptember/CAS502/wiki/Installation)
+[See the Installation Guide](https://github.com/SilverSeptember/CAS502/wiki/Installation-Guide)
  
 
 ### GUI Guide
