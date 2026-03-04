@@ -1,13 +1,35 @@
-## How to Use the application
+## How to Use the Application
 
-### Steps
-1. Clone the [repository](https://github.com/SilverSeptember/CAS502)
-2. Create a virtual environment
-3. Install dependencies
-4. Launch the GUI (primary interface):
+### Steps to set up
+
+1. Clone the repository:
+```bash
+git clone https://github.com/SilverSeptember/CAS502.git
+cd CAS502
+```
+
+2. Create a virtual environment:
+```bash
+python3 -m venv venv
+source venv/bin/activate        # macOS / Linux
+# venv\Scripts\activate         # Windows
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+4. Launch the GUI:
 ```bash
 python scripts/run_model.py
 ```
+
+5. Run the test suite (optional, to verify everything is working):
+```bash
+python3 -m pytest -v
+```
+
 ### GUI Guide
 - Click **Run Simulation** to compute all three models (SIR, SIRS, and extended SIRS with demography and migration).
 - Four tabbed plots appear on the left:
